@@ -1,5 +1,4 @@
-My First Github repository
-Feature branch practice
+
 cat << 'EOF' > cgpa_calc.py
 n = int(input("Enter number of subjects: "))
 total_points = 0
